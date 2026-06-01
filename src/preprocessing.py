@@ -15,7 +15,7 @@ def extract_rois(img_rgb):
         roi_sup, roi_inf
     """
 
-    roi_sup = img_rgb[80:460, 1120:2925]
+    roi_sup = img_rgb[80:445, 1120:2925]
     roi_inf = img_rgb[1634:2154, 940:3140]
 
     return roi_sup, roi_inf
